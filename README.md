@@ -18,7 +18,7 @@ python -m pip install -e .
 To also install the test and development tooling:
 
 ```bash
-python -m pip install -e ".[test,dev]"
+python -m pip install -e ".[dev]"
 ```
 
 ## Testing
