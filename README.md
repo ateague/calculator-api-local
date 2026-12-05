@@ -25,7 +25,7 @@ python -m pip install -e ".[dev]"
 
 Run the test suite with `python -m pytest`. Pytest is configured to collect only from
 `tests`, measure `core.py` and `server.py` with branch coverage, report missing lines,
-and fail below 95% coverage. Each API test uses a fresh temporary SQLite database, so
+and fail below 80% coverage. Each API test uses a fresh temporary SQLite database, so
 no `calculator.db` is created.
 
 Run the complete quality gate with:
